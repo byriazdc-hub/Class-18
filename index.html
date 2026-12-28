@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Dashboard</title>
+  <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <nav id="top-bar">
+    <a href="#" class="nav-btn active" id="dark">Dark</a>
+    <a href="#" class="nav-btn" id="light">Light</a>
+    <a href="#" class="nav-btn" id="refresh">Refresh</a>
+    <a href="#" class="nav-btn" id="toggle">Toggle</a>
+    <a href="#" class="nav-btn" id="slideTop">Slide Top</a>
+    <a href="#" class="nav-btn" id="slideBottom">Slide Bottom</a>
+    <a href="#" class="nav-btn" id="fadeIn">Fade In</a>
+    <a href="#" class="nav-btn" id="fadeOut">Fade Out</a>
+  </nav>
+
+  <main id="content">
+
+    <!-- LEFT: DELETE FORM -->
+    <section class="card delete-wrapper" id="cardToggle">
+      <div class="card-inner" id="delete-card">
+        <div class="card-header" id="deleteTitle">
+          <svg class="repo-icon" viewBox="0 0 24 24">
+            <path d="M11 17H6a2 2 0 0 0-2 2V5a2 2 0 0 1 2-2h12v8M4 19a2 2 0 0 0 2 2h5"/>
+            <rect x="13" y="16" width="8" height="6" rx="1"/>
+            <path d="M15 16v-1.5a2 2 0 0 1 4 0V16"/>
+          </svg>
+          <h2 id="deleteTitles">Delete 2026. Good Bye</h2>
+          <div class="stats"><span>☆ 50K stars</span><span>👁 10M watchers</span></div>
+        </div>
+        <div class="line"></div>
+        <form id="delete-form">
+          <label for="confirm">To confirm, type "Delete" in the box below</label>
+          <input type="text" id="confirm" autocomplete="off" placeholder="Type 'Delete' to confirm">
+          <button type="button" id="deleteBtn" disabled >Delete 2026</button>
+          <span id="deleteS" hidden >Delete Successfully</span>
+        </form>
+      </div>
+    </section>
+
+    <!-- RIGHT: LOGIN FORM -->
+    <section class="card login-wrapper" id="formToggle">
+      <div class="card-inner" id="login-card">
+        <div class="logo">✦</div>
+        <h2>Welcome Back</h2>
+        <p class="subtitle">Sign in to continue</p>
+        <div class="title-line"></div>
+        <form id="login-form">
+          <div class="input-group">
+            <input type="email" id="inputEmail" placeholder=" ">
+            <label for="email">Email Address</label>
+            <span class="error-message" id="emailError" hidden>Please enter a valid email address</span>
+          </div>
+          <div class="input-group">
+            <input type="password" id="inputPassword" placeholder=" ">
+            <label for="password">Password</label>
+            <span class="error-message" id="passwordError" hidden>Password must be at least 8 characters long</span>
+          </div>
+          <div class="options" >
+            <label class="remember"><input type="checkbox" id="remember"> Remember me</label>
+            <span id="mustChecked" hidden >Please Checked</span>
+            <a href="#">Forgot password?</a>
+          </div>
+          <button type="button" id="loginBtn">LOG IN</button>
+        </form>
+        <span class="or" id="or" hidden style="color:red">Type Your Information</span>
+        <span class="or" id="wrongInfo" hidden style="color:red">Wrong Information</span>
+        <span class="or" id="successInfo" hidden style="color:green">Login Successful</span>
+        <p class="signup">Don't have an account? <a href="#">Sign up</a></p>
+        <span style="color: yellow;margin-top: 20px;">Must Be Type "...@gmail.com or Password 8 digit"</span>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="./JavaScript/jquery-4.1.0.js"></script>
+  <script src="./JavaScript/style.js"></script>
+</body>
+</html>
